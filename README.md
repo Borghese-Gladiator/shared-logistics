@@ -1,4 +1,4 @@
-# CarShare PWA
+# Shared Logistics
 
 A mobile-first responsive web app + PWA for two people sharing one car informally. Coordinate
 availability, reservations, current status, handoffs, parking location, and shared notes —

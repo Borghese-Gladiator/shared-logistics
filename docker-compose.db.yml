@@ -2,15 +2,15 @@ services:
   postgres:
     image: postgres:16-alpine
     environment:
-      POSTGRES_USER: carshare
-      POSTGRES_PASSWORD: carshare
-      POSTGRES_DB: carshare
+      POSTGRES_USER: shared_logistics
+      POSTGRES_PASSWORD: shared_logistics
+      POSTGRES_DB: shared_logistics
     ports:
       - "5433:5432"
     volumes:
-      - carshare_pgdata:/var/lib/postgresql/data
+      - shared_logistics_pgdata:/var/lib/postgresql/data
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U carshare -d carshare"]
+      test: ["CMD-SHELL", "pg_isready -U shared_logistics -d shared_logistics"]
       interval: 2s
       timeout: 3s
       retries: 20
@@ -18,7 +18,7 @@ services:
   neon-proxy:
     image: ghcr.io/timowilhelm/local-neon-http-proxy:main
     environment:
-      PG_CONNECTION_STRING: postgres://carshare:carshare@postgres:5432/carshare
+      PG_CONNECTION_STRING: postgres://shared_logistics:shared_logistics@postgres:5432/shared_logistics
     ports:
       - "4444:4444"
     depends_on:
@@ -26,4 +26,4 @@ services:
         condition: service_healthy
 
 volumes:
-  carshare_pgdata:
+  shared_logistics_pgdata:

@@ -68,12 +68,12 @@ export default function SettingsPage() {
           </div>
           {isStandalone || installed ? (
             <p className="text-body-md text-on-surface-variant">
-              CarShare is installed on this device.
+              Shared Logistics is installed on this device.
             </p>
           ) : canInstall ? (
             <>
               <p className="mb-md text-body-md text-on-surface-variant">
-                Add CarShare to your home screen for a faster, full-screen experience.
+                Add Shared Logistics to your home screen for a faster, full-screen experience.
               </p>
               <button
                 onClick={() => void handleInstall()}
@@ -91,7 +91,7 @@ export default function SettingsPage() {
         {/* About card */}
         <div className="rounded-2xl bg-surface-container-lowest p-md shadow-[var(--shadow-card)]">
           <h2 className="mb-sm text-headline-lg-mobile text-on-surface">About</h2>
-          <p className="text-body-sm text-on-surface-variant">CarShare · v0.1.0</p>
+          <p className="text-body-sm text-on-surface-variant">Shared Logistics · v0.1.0</p>
           <p className="mt-xs text-body-sm text-on-surface-variant">
             A planner that checks if your plans still fit.
           </p>

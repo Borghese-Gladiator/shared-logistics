@@ -1,6 +1,6 @@
 const encoder = new TextEncoder()
 
-export const COOKIE_NAME = 'carshare_session'
+export const COOKIE_NAME = 'shared_logistics_session'
 export const COOKIE_MAX_AGE = 60 * 60 * 24 * 30 // 30 days in seconds
 
 type SessionPayload = { iat: number }

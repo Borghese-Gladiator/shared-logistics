@@ -15,7 +15,7 @@ let _deferred: BeforeInstallPromptEvent | null = null
 // Fired whenever the captured prompt's availability changes (captured or
 // cleared). Subscribers (e.g. Settings) read getDeferredInstallPrompt() on it,
 // so a beforeinstallprompt that fires AFTER a page mounts is not missed.
-export const INSTALL_PROMPT_EVENT = 'carshare:install-availability'
+export const INSTALL_PROMPT_EVENT = 'shared-logistics:install-availability'
 
 export function getDeferredInstallPrompt(): BeforeInstallPromptEvent | null {
   return _deferred

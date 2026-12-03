@@ -7,7 +7,7 @@ process.chdir(path.join(__dirname, '..'))
 
 const ENV_FILE = '.env.local'
 const COMPOSE = 'docker compose -f docker-compose.db.yml'
-const LOCAL_DB_URL = 'postgres://carshare:carshare@localhost:5433/carshare'
+const LOCAL_DB_URL = 'postgres://shared_logistics:shared_logistics@localhost:5433/shared_logistics'
 const PLACEHOLDERS = new Set([
   '',
   'change-me-to-your-shared-access-code',
@@ -32,7 +32,7 @@ function setKeys(updates: Record<string, string>): void {
 
 function fillSecrets(): void {
   const updates: Record<string, string> = {}
-  if (PLACEHOLDERS.has(readKey('ACCESS_CODE'))) updates.ACCESS_CODE = 'carshare-local'
+  if (PLACEHOLDERS.has(readKey('ACCESS_CODE'))) updates.ACCESS_CODE = 'shared-logistics-local'
   if (PLACEHOLDERS.has(readKey('SESSION_SECRET'))) updates.SESSION_SECRET = randomBytes(32).toString('hex')
   setKeys(updates)
 }

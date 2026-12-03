@@ -14,7 +14,7 @@ export function UserSwitcher({ currentUserId, onChange }: UserSwitcherProps) {
   const current = USERS.find((u) => u.id === currentUserId) ?? null
 
   const select = (userId: string) => {
-    localStorage.setItem('carshare_user_id', userId)
+    localStorage.setItem('shared_logistics_user_id', userId)
     onChange(userId)
     setOpen(false)
   }

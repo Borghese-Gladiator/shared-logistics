@@ -1,6 +1,6 @@
 {
-  "name": "CarShare",
-  "short_name": "CarShare",
+  "name": "Shared Logistics",
+  "short_name": "Shared Logistics",
   "description": "Shared car coordination for two people",
   "start_url": "/compare",
   "display": "standalone",

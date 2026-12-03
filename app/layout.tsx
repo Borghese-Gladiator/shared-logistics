@@ -16,13 +16,13 @@ export const viewport: Viewport = {
 }
 
 export const metadata: Metadata = {
-  title: 'CarShare',
+  title: 'Shared Logistics',
   description: 'Shared car coordination for two people',
   manifest: '/manifest.json',
   appleWebApp: {
     capable: true,
     statusBarStyle: 'default',
-    title: 'CarShare',
+    title: 'Shared Logistics',
   },
   icons: { apple: '/icons/icon.svg' },
 }

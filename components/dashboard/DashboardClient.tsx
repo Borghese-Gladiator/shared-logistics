@@ -107,12 +107,12 @@ export function DashboardClient() {
   const [currentUserId, setCurrentUserId] = useState<string | null>(null)
 
   useEffect(() => {
-    setCurrentUserId(localStorage.getItem('carshare_user_id'))
+    setCurrentUserId(localStorage.getItem('shared_logistics_user_id'))
   }, [])
 
   const fetchData = useCallback(async () => {
     try {
-      const userId = localStorage.getItem('carshare_user_id')
+      const userId = localStorage.getItem('shared_logistics_user_id')
       const res = await fetch(
         '/api/dashboard/status' + (userId ? `?userId=${userId}` : ''),
       )
@@ -137,7 +137,7 @@ export function DashboardClient() {
   }, [fetchData])
 
   const handleReturn = async (rd: ReturnData) => {
-    const userId = localStorage.getItem('carshare_user_id')
+    const userId = localStorage.getItem('shared_logistics_user_id')
     if (!userId) {
       setError('Pick who you are (top right) before returning the car.')
       return
@@ -173,7 +173,7 @@ export function DashboardClient() {
       <header className="fixed top-0 z-40 flex h-16 w-full items-center justify-between bg-background/80 px-gutter backdrop-blur-md">
         <div className="flex items-center gap-2">
           <Car className="text-primary" />
-          <span className="text-headline-lg-mobile font-bold text-primary">CarShare</span>
+          <span className="text-headline-lg-mobile font-bold text-primary">Shared Logistics</span>
         </div>
         <UserSwitcher currentUserId={currentUserId} onChange={setCurrentUserId} />
       </header>

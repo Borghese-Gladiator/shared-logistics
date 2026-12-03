@@ -46,7 +46,7 @@ export function BottomNav() {
         className="fixed inset-y-0 left-0 z-50 hidden w-56 bg-surface-container-lowest p-md shadow-[var(--shadow-card)] md:block"
         aria-label="Sidebar"
       >
-        <p className="px-sm pb-lg text-headline-lg-mobile text-on-surface">CarShare</p>
+        <p className="px-sm pb-lg text-headline-lg-mobile text-on-surface">Shared Logistics</p>
         <ul className="space-y-xs">
           {tabs.map(({ href, label, Icon }) => (
             <li key={href}>
