@@ -1,4 +1,4 @@
-# CarShare PWA
+# Shared Logistics
 
 Next.js (App Router) PWA. Neon Postgres, Tailwind, Vercel.
 

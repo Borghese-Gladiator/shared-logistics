@@ -170,7 +170,7 @@ export function CalendarClient() {
   const [currentUserId, setCurrentUserId] = useState<string | null>(null)
 
   useEffect(() => {
-    setCurrentUserId(localStorage.getItem('carshare_user_id'))
+    setCurrentUserId(localStorage.getItem('shared_logistics_user_id'))
   }, [])
 
   const goToWeek = (delta: number) => {
