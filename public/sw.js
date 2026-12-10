@@ -1,4 +1,4 @@
-const CACHE = 'carshare-v2'
+const CACHE = 'shared-logistics-v2'
 
 // Precached on install. /offline is PUBLIC (no auth) and fully static, so its
 // fetch always returns 200 — it is the guaranteed offline navigation fallback.

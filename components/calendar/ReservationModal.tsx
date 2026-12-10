@@ -66,7 +66,7 @@ export function ReservationModal({
       setEndTime(isoToLocalInput(editTarget.end_time))
       setSelectedUserId(editTarget.user_id)
     } else {
-      const stored = localStorage.getItem('carshare_user_id')
+      const stored = localStorage.getItem('shared_logistics_user_id')
       if (stored) setSelectedUserId(stored)
     }
   }, [editTarget])

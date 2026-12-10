@@ -11,7 +11,7 @@ export default function OfflinePage() {
         </div>
         <h1 className="text-headline-lg-mobile text-on-surface">You&rsquo;re offline</h1>
         <p className="mt-sm text-body-sm text-on-surface-variant">
-          CarShare needs a connection to load. Check your network and try again.
+          Shared Logistics needs a connection to load. Check your network and try again.
         </p>
       </div>
     </main>

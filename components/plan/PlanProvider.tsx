@@ -14,7 +14,7 @@ type PlanState = {
   setResult: (result?: GenerateResult) => void
 }
 
-const KEY = 'carshare-plan-v1'
+const KEY = 'shared-logistics-plan-v1'
 const Ctx = createContext<PlanState | null>(null)
 
 export function PlanProvider({ children }: { children: React.ReactNode }) {
